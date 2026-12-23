@@ -1,0 +1,15 @@
+{
+  "endpoint": "http://127.0.0.1:8080",
+  "botdev_dir": "~/.botdev",
+  "hf_home": "~/.cache/huggingface",
+  "botdev_bin": "~/.local/bin/botdev",
+  "splash_plist": "~/Library/LaunchAgents/local.splash.qwen4.plist",
+  "splash_model": "qwen4-35b-a3b-unbound",
+  "hermes_dir": "~/.hermes",
+  "hermes_agent_name": "",
+  "openclaw_dir": "~/.openclaw",
+  "openclaw_agent_name": "",
+  "terminal_app": "/Applications/Ghostty.app",
+  "agents_dashboard_bin": "~/.local/bin/agents-dashboard",
+  "splash_top_bin": "~/.local/bin/splash-top"
+}
