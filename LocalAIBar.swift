@@ -82,7 +82,9 @@ struct AppConfig: Sendable {
     let splashTopBin: String?
     let totalRAMFallbackGiB: Double
 
-    static let appBinary = "/Applications/LocalAIBar.app/Contents/MacOS/LocalAIBar"
+    static var appBinary: String {
+        Bundle.main.executablePath ?? "/Applications/LocalAIBar.app/Contents/MacOS/LocalAIBar"
+    }
     static let loginLabel = "io.github.localaibar"
     static var loginPlist: String {
         "\(NSHomeDirectory())/Library/LaunchAgents/\(loginLabel).plist"

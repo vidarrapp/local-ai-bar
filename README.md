@@ -53,6 +53,21 @@ If you run 30B–100B+ local MLX models on an Apple Silicon Mac alongside heavy 
 
 ## Quick Start
 
+### Option 1: Download Prebuilt App (Apple Silicon, macOS 15+)
+
+1. Download `LocalAIBar-v1.0.0-arm64.zip` from the [latest release](https://github.com/vidarrapp/local-ai-bar/releases/latest).
+2. Unzip and move `LocalAIBar.app` to `/Applications`.
+3. Clear the macOS quarantine flag once and launch:
+
+```bash
+xattr -cr /Applications/LocalAIBar.app
+open /Applications/LocalAIBar.app
+```
+
+> **Why `xattr -cr`?** Prebuilt releases are ad-hoc signed and not Apple-notarized, so macOS Gatekeeper quarantines browser downloads until you clear the quarantine attribute.
+
+### Option 2: Build from Source (~3s, no Gatekeeper prompt)
+
 ```bash
 git clone https://github.com/vidarrapp/local-ai-bar.git
 cd local-ai-bar
